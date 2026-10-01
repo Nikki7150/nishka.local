@@ -1,0 +1,10 @@
+.landing-container {
+    height: 100dvh;
+    background-color: beige;
+    margin: 0;
+}
+
+.heading {
+    margin: 0;
+    padding: 10px;
+}

@@ -1,0 +1,10 @@
+.about-container {
+    height: 100dvh;
+    background-color: antiquewhite;
+    margin: 0;
+}
+
+.heading {
+    margin: 0;
+    padding: 10px;
+}

@@ -1,12 +1,16 @@
-import { useState } from 'react'
-import '../src/styles/global.css'
+import '../src/styles/global.css';
+import Navbar from './components/Navbar/Navbar';
+import Landing from './pages/Landing';
+import About from './pages/About';
 
 function App() {
   return (
     <div className="App">
-      <h1>Vite + React</h1>
+      <Navbar />
+      <Landing />
+      <About />
     </div>
-  )
-}
+  );
+};
 
-export default App
+export default App;
